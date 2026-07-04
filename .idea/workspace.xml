@@ -23,6 +23,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MarkdownSettingsMigration">
@@ -169,7 +174,7 @@
       <option name="presentableId" value="Default" />
       <updated>1783150301559</updated>
       <workItem from="1783150303179" duration="7524000" />
-      <workItem from="1783179153527" duration="1149000" />
+      <workItem from="1783179153527" duration="1841000" />
     </task>
     <task id="LOCAL-00001" summary="123">
       <created>1783172290700</created>
@@ -192,7 +197,21 @@
       <option name="project" value="LOCAL" />
       <updated>1783180368984</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="123">
+      <created>1783180526900</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1783180526900</updated>
+    </task>
+    <task id="LOCAL-00005" summary="123">
+      <created>1783181045778</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1783181045778</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
