@@ -1,24 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="maven_web_archetype:war exploded" />
+    </artifacts-to-build>
+  </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8cb7a0bd-314b-41e7-bbd2-897930cbb914" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_java/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_test.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web_archetype/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web_archetype/.mvn/jvm.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web_archetype/.mvn/maven.config" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web_archetype/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web_archetype/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/maven_web_archetype/src/main/webapp/index.html" afterDir="false" />
-    </list>
+    <list default="true" id="8cb7a0bd-314b-41e7-bbd2-897930cbb914" name="Changes" comment="123" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -63,7 +54,7 @@
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "MavenSettings"
+    "settings.editor.selected.configurable": "http.proxy"
   }
 }]]></component>
   <component name="RunManager">
@@ -177,8 +168,23 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1783150301559</updated>
-      <workItem from="1783150303179" duration="2647000" />
+      <workItem from="1783150303179" duration="7524000" />
     </task>
+    <task id="LOCAL-00001" summary="123">
+      <created>1783172290700</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783172290700</updated>
+    </task>
+    <task id="LOCAL-00002" summary="123">
+      <created>1783173134727</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1783173134727</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -194,6 +200,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="123" />
+    <option name="LAST_COMMIT_MESSAGE" value="123" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
